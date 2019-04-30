@@ -4,6 +4,22 @@
 
 使用了jitpack打包发布，所以使用之前要添加jitpack的仓库
 
+```xml
+    <repositories>
+        <repository>
+            <id>jitpack.io</id>
+            <url>https://jitpack.io</url>
+        </repository>
+    </repositories>
+```
+然后添加对应组件的依赖
+```xml
+	<dependency>
+	    <groupId>com.github.zeemood.wechat-open-sdk</groupId>
+	    <artifactId>{对应组件名}</artifactId>
+	    <version>{TAG}</version>
+	</dependency>
+```
 ## 具体的代码示例：
 
-### 1.[微信登录](https://github.com/zeemood/wechat-open-sdk/wiki/%E5%BE%AE%E4%BF%A1%E7%99%BB%E5%BD%95)
+### 1.[微信登录  wechat-open-sdk-login-spring-boot-starter](https://github.com/zeemood/wechat-open-sdk/wiki/%E5%BE%AE%E4%BF%A1%E7%99%BB%E5%BD%95)
