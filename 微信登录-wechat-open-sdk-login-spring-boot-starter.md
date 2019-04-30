@@ -1,5 +1,6 @@
 > 微信登录主要做了app，网站应用和公众号的。其实这三个都是获取用户信息的接口，流程都差不多，甚至连授权后回调地址都一样。
 
+使用了jitpack发布版本依赖，不懂引入的请看引言
 
 ## 1. 关键类
 - 注解：@EnableWechatWebAppLogin(网站应用)、@EnableWechatMobileAppLogin(移动应用)、@EnableWechatMpLogin(公众号)
