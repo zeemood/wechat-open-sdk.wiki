@@ -1,1 +1,1 @@
-Welcome to the wechat-open-sdk wiki!
+直接看引言吧……非要有这一页
