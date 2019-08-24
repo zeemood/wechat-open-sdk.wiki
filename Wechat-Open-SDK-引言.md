@@ -23,3 +23,4 @@
 ## 具体的代码示例：
 
 ### 1.[微信登录  wechat-open-sdk-login-spring-boot-starter](https://github.com/zeemood/wechat-open-sdk/wiki/%E5%BE%AE%E4%BF%A1%E7%99%BB%E5%BD%95)
+### 2.[微信支付 wechat-open-sdk-pay-spring-boot-starter](https://github.com/zeemood/wechat-open-sdk/wiki/%E5%BE%AE%E4%BF%A1%E6%94%AF%E4%BB%98)
